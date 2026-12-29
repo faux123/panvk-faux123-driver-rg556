@@ -191,10 +191,10 @@ The same driver is released for each device I own, each in its own repository: [
 
 **Read this first: you need an app that can load it.** Most driver pickers
 were written for Adreno and refuse or ignore a Mali package.
-[GameNative-Mali](https://github.com/faux123/GameNative-Mali/releases) can import
-it from version 1.2.1-mali.11: open **Driver Manager**, import the zip, then
-select it for a game under **Graphics**. That import screen is new and has had
-little use.
+Upstream [GameNative](https://github.com/utkarshdalal/GameNative/releases) (1.4.3 and newer)
+can import it natively: open **Driver Manager**, import the zip, then select it for a game
+under **Graphics**. See [PanVK emulator settings](https://canonspike.com/drivers/settings/)
+for recommended settings.
 
 1. Download `panvk_faux123_<version>.adpkg.zip` from
    [Releases](../../releases). Do not unzip it.
